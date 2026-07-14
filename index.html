@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Educational Tour – Premier educational travel company offering domestic and international school & college tours. Learn beyond the classroom with curated educational experiences." />
+  <meta name="keywords" content="educational tour, school tour packages, college tours, educational travel India, student tours, domestic tours, international student tours" />
+  <meta name="author" content="Educational Tour" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Educational Tour – Learn Beyond the Classroom" />
+  <meta property="og:description" content="Premier educational travel company offering curated school & college tour packages across India and the world." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero-banner.jpg" />
+  <meta property="og:url" content="https://educationaltour.com" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Educational Tour – Learn Beyond the Classroom" />
+  <meta name="twitter:description" content="Premier educational travel company offering curated tour packages." />
+
+  <title>Educational Tour – Learn Beyond the Classroom | Explore, Discover & Experience</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Favicon (SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🎓</text></svg>" />
+</head>
+<body>
+
+<!-- ============================================================
+     LOADING SCREEN
+     ============================================================ -->
+<div class="loading-screen" id="loading-screen" aria-hidden="true">
+  <div class="loading-logo">Educational Tour</div>
+  <div class="loading-bar-wrapper">
+    <div class="loading-bar"></div>
+  </div>
+  <p style="color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-top: 8px;">Preparing your journey...</p>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+
+    <!-- Logo -->
+    <a href="index.html" class="nav-logo" aria-label="Educational Tour Home">
+      <div class="logo-icon" aria-hidden="true">🎓</div>
+      <div class="logo-text">
+        <span class="logo-title">Educational Tour</span>
+        <span class="logo-subtitle">Explore · Discover · Experience</span>
+      </div>
+    </a>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="about.html" class="nav-link">About Us</a></li>
+      <li class="nav-dropdown">
+        <a href="domestic-tours.html" class="nav-link">Tours ▾</a>
+        <div class="nav-dropdown-menu">
+          <a href="domestic-tours.html" class="nav-dropdown-item"><span>🇮🇳</span> Domestic Tours</a>
+          <a href="international-tours.html" class="nav-dropdown-item"><span>🌍</span> International Tours</a>
+          <a href="school-college-packages.html" class="nav-dropdown-item"><span>🎒</span> School & College</a>
+        </div>
+      </li>
+      <li><a href="educational-destinations.html" class="nav-link">Destinations</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
+      <li><a href="faqs.html" class="nav-link">FAQs</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- Nav Actions -->
+    <div class="nav-actions">
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark/light mode" id="theme-btn">
+        <span class="theme-toggle-icon">🌙</span>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm" id="nav-quote-btn">Get a Quote</a>
+      <button class="nav-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" aria-label="Mobile navigation">
+  <ul class="mobile-nav-links">
+    <li><a href="index.html" class="mobile-nav-link">🏠 Home</a></li>
+    <li><a href="about.html" class="mobile-nav-link">ℹ️ About Us</a></li>
+    <li><a href="domestic-tours.html" class="mobile-nav-link">🇮🇳 Domestic Tours</a></li>
+    <li><a href="international-tours.html" class="mobile-nav-link">🌍 International Tours</a></li>
+    <li><a href="school-college-packages.html" class="mobile-nav-link">🎒 School & College</a></li>
+    <li><a href="educational-destinations.html" class="mobile-nav-link">📍 Destinations</a></li>
+    <li><a href="gallery.html" class="mobile-nav-link">🖼️ Gallery</a></li>
+    <li><a href="testimonials.html" class="mobile-nav-link">💬 Testimonials</a></li>
+    <li><a href="faqs.html" class="mobile-nav-link">❓ FAQs</a></li>
+    <li><a href="contact.html" class="mobile-nav-link">📞 Contact Us</a></li>
+  </ul>
+  <a href="contact.html" class="btn btn-primary" style="width:100%; justify-content:center;">Get a Free Quote</a>
+</div>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section class="hero" id="hero" aria-label="Hero section">
+  <!-- Background Image -->
+  <div class="hero-bg" aria-hidden="true">
+    <img
+      src="assets/images/hero-banner.jpg"
+      alt="Students on educational tour exploring the world"
+      loading="eager"
+    />
+    <div class="hero-overlay"></div>
+  </div>
+
+  <!-- Particles -->
+  <div class="hero-particles" aria-hidden="true"></div>
+
+  <!-- Content -->
+  <div class="hero-content">
+
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      India's Premier Educational Tour Company
+    </div>
+
+    <h1 class="hero-title">
+      Learn <span class="highlight">Beyond</span> the Classroom –<br>
+      Explore, Discover &amp; Experience
+    </h1>
+
+    <p class="hero-subtitle">
+      We craft transformative educational journeys for schools, colleges, and universities
+      across India and the world. Every tour is a lesson, every destination a classroom.
+    </p>
+
+    <div class="hero-actions">
+      <a href="domestic-tours.html" class="btn btn-primary btn-lg" id="hero-explore-btn">
+        ✈️ Explore Tours
+      </a>
+      <a href="contact.html" class="btn btn-outline btn-lg" id="hero-quote-btn">
+        📋 Get a Quote
+      </a>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="hero-search">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="text"
+          id="hero-search"
+          class="search-input"
+          placeholder="Search destinations (e.g., Manali, Paris, Singapore...)"
+          aria-label="Search tour destinations"
+          autocomplete="off"
+        />
+        <button class="search-btn" aria-label="Search">Search</button>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-value">50K+</span>
+        <span class="hero-stat-label">Students Served</span>
+      </div>
+      <div class="hero-stat-divider" aria-hidden="true"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-value">500+</span>
+        <span class="hero-stat-label">Schools &amp; Colleges</span>
+      </div>
+      <div class="hero-stat-divider" aria-hidden="true"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-value">100+</span>
+        <span class="hero-stat-label">Destinations</span>
+      </div>
+      <div class="hero-stat-divider" aria-hidden="true"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-value">15+</span>
+        <span class="hero-stat-label">Years Experience</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY CHOOSE US
+     ============================================================ -->
+<section class="section" id="why-choose-us" aria-labelledby="why-heading">
+  <div class="container">
+
+    <div class="text-center reveal">
+      <span class="section-badge">✨ Why Choose Us</span>
+      <h2 class="section-title" id="why-heading">
+        Everything You Need for a <span class="text-gradient">Perfect Educational Tour</span>
+      </h2>
+      <p class="section-subtitle">
+        We go beyond just travel – we craft experiences that educate, inspire, and transform young minds through hands-on exploration.
+      </p>
+    </div>
+
+    <div class="grid-4" style="align-items:stretch;">
+
+      <div class="feature-card reveal delay-1">
+        <div class="feature-icon" aria-hidden="true">🛡️</div>
+        <h3 class="feature-title">100% Safe & Secure</h3>
+        <p class="feature-desc">Expert-supervised tours with certified guides, comprehensive insurance, and 24/7 emergency support for complete peace of mind.</p>
+      </div>
+
+      <div class="feature-card reveal delay-2">
+        <div class="feature-icon" aria-hidden="true">🎓</div>
+        <h3 class="feature-title">Expert-Led Tours</h3>
+        <p class="feature-desc">Qualified educational coordinators and subject matter experts who turn every landmark into a rich learning opportunity.</p>
+      </div>
+
+      <div class="feature-card reveal delay-3">
+        <div class="feature-icon" aria-hidden="true">💰</div>
+        <h3 class="feature-title">Best Value Packages</h3>
+        <p class="feature-desc">Transparent, all-inclusive pricing with no hidden costs. We offer flexible EMI options and group discounts for schools.</p>
+      </div>
+
+      <div class="feature-card reveal delay-4">
+        <div class="feature-icon" aria-hidden="true">🌍</div>
+        <h3 class="feature-title">100+ Destinations</h3>
+        <p class="feature-desc">From the historic forts of Rajasthan to the wonders of Europe – we cover domestic and international educational destinations.</p>
+      </div>
+
+      <div class="feature-card reveal delay-1">
+        <div class="feature-icon" aria-hidden="true">🚌</div>
+        <h3 class="feature-title">Premium Transport</h3>
+        <p class="feature-desc">AC coaches, trains, and flights – all arranged seamlessly. Comfortable, GPS-tracked vehicles for group travel safety.</p>
+      </div>
+
+      <div class="feature-card reveal delay-2">
+        <div class="feature-icon" aria-hidden="true">🏨</div>
+        <h3 class="feature-title">Curated Stays</h3>
+        <p class="feature-desc">Carefully selected hotels and hostels that are safe, hygienic, and educational-tour-friendly with dedicated group facilities.</p>
+      </div>
+
+      <div class="feature-card reveal delay-3">
+        <div class="feature-icon" aria-hidden="true">📋</div>
+        <h3 class="feature-title">Custom Itineraries</h3>
+        <p class="feature-desc">Tailored tour plans designed around your curriculum, budget, age group, and school calendar for maximum educational value.</p>
+      </div>
+
+      <div class="feature-card reveal delay-4">
+        <div class="feature-icon" aria-hidden="true">📞</div>
+        <h3 class="feature-title">24/7 Support</h3>
+        <p class="feature-desc">Dedicated tour managers and round-the-clock helpline ensuring every moment of the journey is smooth and stress-free.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     STATISTICS
+     ============================================================ -->
+<section class="stats-section" aria-label="Company statistics">
+  <div class="container">
+    <div class="stats-grid">
+
+      <div class="stat-item reveal">
+        <div class="stat-icon" aria-hidden="true">👨‍🎓</div>
+        <div class="stat-value">
+          <span data-count="50000" data-suffix="+">0</span>
+        </div>
+        <div class="stat-label">Students Served</div>
+      </div>
+
+      <div class="stat-item reveal delay-2">
+        <div class="stat-icon" aria-hidden="true">🏫</div>
+        <div class="stat-value">
+          <span data-count="500" data-suffix="+">0</span>
+        </div>
+        <div class="stat-label">Partner Schools</div>
+      </div>
+
+      <div class="stat-item reveal delay-3">
+        <div class="stat-icon" aria-hidden="true">📍</div>
+        <div class="stat-value">
+          <span data-count="100" data-suffix="+">0</span>
+        </div>
+        <div class="stat-label">Destinations Covered</div>
+      </div>
+
+      <div class="stat-item reveal delay-4">
+        <div class="stat-icon" aria-hidden="true">⭐</div>
+        <div class="stat-value">
+          <span data-count="15" data-suffix="+">0</span>
+        </div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     POPULAR DESTINATIONS
+     ============================================================ -->
+<section class="section section-alt" id="destinations" aria-labelledby="dest-heading">
+  <div class="container">
+
+    <div class="text-center reveal">
+      <span class="section-badge">📍 Top Destinations</span>
+      <h2 class="section-title" id="dest-heading">
+        Popular <span class="text-gradient">Educational Destinations</span>
+      </h2>
+      <p class="section-subtitle">
+        Hand-picked destinations that offer exceptional educational and cultural experiences for students of all ages.
+      </p>
+    </div>
+
+    <div class="grid-4" style="grid-template-columns: repeat(4, 1fr); gap: var(--space-5);">
+
+      <div class="destination-card reveal delay-1">
+        <img src="assets/images/taj-mahal.jpg" alt="Taj Mahal, Agra – Students on educational tour" loading="lazy" />
+        <div class="destination-card-overlay">
+          <span class="destination-country">India</span>
+          <h3 class="destination-name">Agra & Taj Mahal</h3>
+          <div class="destination-meta">
+            <span>🕐 3-5 Days</span>
+            <span>|</span>
+            <span>⭐ 4.9</span>
+          </div>
+          <a href="domestic-tours.html" class="destination-explore">Explore →</a>
+        </div>
+      </div>
+
+      <div class="destination-card reveal delay-2">
+        <img src="assets/images/manali.jpg" alt="Manali, Himachal Pradesh – Adventure educational tour" loading="lazy" />
+        <div class="destination-card-overlay">
+          <span class="destination-country">India</span>
+          <h3 class="destination-name">Manali</h3>
+          <div class="destination-meta">
+            <span>🕐 5-7 Days</span>
+            <span>|</span>
+            <span>⭐ 4.8</span>
+          </div>
+          <a href="domestic-tours.html" class="destination-explore">Explore →</a>
+        </div>
+      </div>
+
+      <div class="destination-card reveal delay-3">
+        <img src="assets/images/paris.jpg" alt="Paris, France – International educational tour" loading="lazy" />
+        <div class="destination-card-overlay">
+          <span class="destination-country">France</span>
+          <h3 class="destination-name">Paris</h3>
+          <div class="destination-meta">
+            <span>🕐 7-10 Days</span>
+            <span>|</span>
+            <span>⭐ 4.9</span>
+          </div>
+          <a href="international-tours.html" class="destination-explore">Explore →</a>
+        </div>
+      </div>
+
+      <div class="destination-card reveal delay-4">
+        <img src="assets/images/singapore.jpg" alt="Singapore – International educational tour" loading="lazy" />
+        <div class="destination-card-overlay">
+          <span class="destination-country">Singapore</span>
+          <h3 class="destination-name">Singapore</h3>
+          <div class="destination-meta">
+            <span>🕐 6-8 Days</span>
+            <span>|</span>
+            <span>⭐ 4.9</span>
+          </div>
+          <a href="international-tours.html" class="destination-explore">Explore →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-8">
+      <a href="educational-destinations.html" class="btn btn-outline-dark">View All Destinations →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     FEATURED TOUR PACKAGES
+     ============================================================ -->
+<section class="section" id="packages" aria-labelledby="packages-heading">
+  <div class="container">
+
+    <div class="text-center reveal">
+      <span class="section-badge">🏆 Featured Packages</span>
+      <h2 class="section-title" id="packages-heading">
+        Our Most <span class="text-gradient">Popular Tour Packages</span>
+      </h2>
+      <p class="section-subtitle">
+        Carefully designed educational tour packages for schools, colleges and universities – domestic and international.
+      </p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs" role="tablist">
+      <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All Tours</button>
+      <button class="filter-tab" data-filter="domestic" role="tab">Domestic</button>
+      <button class="filter-tab" data-filter="international" role="tab">International</button>
+      <button class="filter-tab" data-filter="school" role="tab">School Tours</button>
+      <button class="filter-tab" data-filter="college" role="tab">College Tours</button>
+    </div>
+
+    <div class="grid-3" id="packages-grid">
+
+      <!-- Package Card 1 -->
+      <article class="card tour-card reveal delay-1" data-category="domestic">
+        <div class="card-img">
+          <img src="assets/images/taj-mahal.jpg" alt="Golden Triangle Tour – Delhi, Agra, Jaipur" loading="lazy" />
+          <span class="card-badge">🏆 Best Seller</span>
+          <div class="card-img-overlay">
+            <div class="card-rating">⭐ 4.9 <span style="color:rgba(255,255,255,0.7); font-weight:400;">(248 reviews)</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-meta-item">🕐 6 Days / 5 Nights</span>
+            <span class="card-meta-item">🌸 Oct – Mar</span>
+            <span class="card-meta-item">👥 Ages 12–18</span>
+          </div>
+          <h3 class="card-title">Golden Triangle Tour</h3>
+          <p class="card-description">Explore the iconic Delhi–Agra–Jaipur circuit. Visit Taj Mahal, Red Fort, Amber Fort, and Qutub Minar with expert guides.</p>
+          <div class="card-highlights">
+            <span class="highlight-tag">Taj Mahal</span>
+            <span class="highlight-tag">Red Fort</span>
+            <span class="highlight-tag">Amber Fort</span>
+            <span class="highlight-tag">UNESCO Sites</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div>
+            <div class="price-label">Starting From</div>
+            <div class="price-value">₹8,500/student</div>
+          </div>
+          <a href="domestic-tours.html" class="btn btn-primary btn-sm" aria-label="View Golden Triangle Tour details">View Details</a>
+        </div>
+      </article>
+
+      <!-- Package Card 2 -->
+      <article class="card tour-card reveal delay-2" data-category="international">
+        <div class="card-img">
+          <img src="assets/images/paris.jpg" alt="European Educational Tour – Paris, London, Amsterdam" loading="lazy" />
+          <span class="card-badge card-badge-secondary">🌍 International</span>
+          <div class="card-img-overlay">
+            <div class="card-rating">⭐ 4.8 <span style="color:rgba(255,255,255,0.7); font-weight:400;">(186 reviews)</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-meta-item">🕐 10 Days / 9 Nights</span>
+            <span class="card-meta-item">🌸 Apr – Oct</span>
+            <span class="card-meta-item">👥 Ages 16–22</span>
+          </div>
+          <h3 class="card-title">European Education Tour</h3>
+          <p class="card-description">Immerse students in the cultural capitals of Europe. Visit world-famous museums, universities, and historic sites across 3 countries.</p>
+          <div class="card-highlights">
+            <span class="highlight-tag">Eiffel Tower</span>
+            <span class="highlight-tag">Louvre Museum</span>
+            <span class="highlight-tag">Oxford</span>
+            <span class="highlight-tag">Anne Frank House</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div>
+            <div class="price-label">Starting From</div>
+            <div class="price-value">₹1,20,000/student</div>
+          </div>
+          <a href="international-tours.html" class="btn btn-primary btn-sm" aria-label="View European tour details">View Details</a>
+        </div>
+      </article>
+
+      <!-- Package Card 3 -->
+      <article class="card tour-card reveal delay-3" data-category="domestic">
+        <div class="card-img">
+          <img src="assets/images/manali.jpg" alt="Himalayan Adventure Educational Tour – Manali, Shimla" loading="lazy" />
+          <span class="card-badge card-badge-warn">🏔️ Adventure</span>
+          <div class="card-img-overlay">
+            <div class="card-rating">⭐ 4.9 <span style="color:rgba(255,255,255,0.7); font-weight:400;">(321 reviews)</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-meta-item">🕐 7 Days / 6 Nights</span>
+            <span class="card-meta-item">🌸 Mar – Jun, Sep – Nov</span>
+            <span class="card-meta-item">👥 Ages 14–20</span>
+          </div>
+          <h3 class="card-title">Himalayan Adventure Camp</h3>
+          <p class="card-description">A perfect blend of adventure, nature study, and cultural exploration in the majestic Himalayas of Manali and Shimla.</p>
+          <div class="card-highlights">
+            <span class="highlight-tag">Trekking</span>
+            <span class="highlight-tag">Snow Activities</span>
+            <span class="highlight-tag">Wildlife Study</span>
+            <span class="highlight-tag">Camping</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div>
+            <div class="price-label">Starting From</div>
+            <div class="price-value">₹12,000/student</div>
+          </div>
+          <a href="domestic-tours.html" class="btn btn-primary btn-sm" aria-label="View Himalayan Adventure tour details">View Details</a>
+        </div>
+      </article>
+
+      <!-- Package Card 4 -->
+      <article class="card tour-card reveal delay-1" data-category="school">
+        <div class="card-img">
+          <img src="assets/images/singapore.jpg" alt="Singapore Science & Technology Tour for schools" loading="lazy" />
+          <span class="card-badge card-badge-secondary">🔬 Science Tour</span>
+          <div class="card-img-overlay">
+            <div class="card-rating">⭐ 5.0 <span style="color:rgba(255,255,255,0.7); font-weight:400;">(147 reviews)</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-meta-item">🕐 8 Days / 7 Nights</span>
+            <span class="card-meta-item">🌸 All Year</span>
+            <span class="card-meta-item">👥 Ages 13–17</span>
+          </div>
+          <h3 class="card-title">Singapore Science & Tech Tour</h3>
+          <p class="card-description">A STEM-focused educational tour through Singapore's world-class science parks, universities, and innovation centers.</p>
+          <div class="card-highlights">
+            <span class="highlight-tag">Science Centre</span>
+            <span class="highlight-tag">NUS Campus</span>
+            <span class="highlight-tag">Marina Bay</span>
+            <span class="highlight-tag">Botanic Gardens</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div>
+            <div class="price-label">Starting From</div>
+            <div class="price-value">₹85,000/student</div>
+          </div>
+          <a href="international-tours.html" class="btn btn-primary btn-sm" aria-label="View Singapore tour details">View Details</a>
+        </div>
+      </article>
+
+      <!-- Package Card 5 -->
+      <article class="card tour-card reveal delay-2" data-category="college">
+        <div class="card-img">
+          <img src="assets/images/about-team.jpg" alt="Industrial Visit and corporate educational tour" loading="lazy" />
+          <span class="card-badge">🏭 Industry Visit</span>
+          <div class="card-img-overlay">
+            <div class="card-rating">⭐ 4.7 <span style="color:rgba(255,255,255,0.7); font-weight:400;">(203 reviews)</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-meta-item">🕐 3-5 Days</span>
+            <span class="card-meta-item">🌸 All Year</span>
+            <span class="card-meta-item">👥 College Students</span>
+          </div>
+          <h3 class="card-title">Industrial Visit Packages</h3>
+          <p class="card-description">Customized industrial visits to leading manufacturing plants, tech companies, and corporate headquarters for engineering and management students.</p>
+          <div class="card-highlights">
+            <span class="highlight-tag">Factory Tours</span>
+            <span class="highlight-tag">Tech Parks</span>
+            <span class="highlight-tag">Expert Sessions</span>
+            <span class="highlight-tag">Networking</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div>
+            <div class="price-label">Starting From</div>
+            <div class="price-value">₹5,500/student</div>
+          </div>
+          <a href="school-college-packages.html" class="btn btn-primary btn-sm" aria-label="View industrial visit details">View Details</a>
+        </div>
+      </article>
+
+      <!-- Package Card 6 -->
+      <article class="card tour-card reveal delay-3" data-category="school">
+        <div class="card-img">
+          <img src="assets/images/manali.jpg" alt="Rajasthan Cultural Heritage Tour for school students" loading="lazy" style="filter:hue-rotate(30deg) saturate(1.2);" />
+          <span class="card-badge">🏰 Cultural Heritage</span>
+          <div class="card-img-overlay">
+            <div class="card-rating">⭐ 4.8 <span style="color:rgba(255,255,255,0.7); font-weight:400;">(289 reviews)</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="card-meta-item">🕐 5 Days / 4 Nights</span>
+            <span class="card-meta-item">🌸 Oct – Feb</span>
+            <span class="card-meta-item">👥 Ages 10–16</span>
+          </div>
+          <h3 class="card-title">Rajasthan Cultural Heritage Tour</h3>
+          <p class="card-description">Explore the royal heritage of Rajasthan with visits to magnificent forts, havelis, folk museums, and live cultural performances.</p>
+          <div class="card-highlights">
+            <span class="highlight-tag">Amber Fort</span>
+            <span class="highlight-tag">City Palace</span>
+            <span class="highlight-tag">Folk Dance</span>
+            <span class="highlight-tag">Camel Safari</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div>
+            <div class="price-label">Starting From</div>
+            <div class="price-value">₹9,800/student</div>
+          </div>
+          <a href="school-college-packages.html" class="btn btn-primary btn-sm" aria-label="View Rajasthan tour details">View Details</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="text-center mt-8">
+      <a href="domestic-tours.html" class="btn btn-primary" style="margin-right:16px;">🇮🇳 View Domestic Tours</a>
+      <a href="international-tours.html" class="btn btn-outline-dark">🌍 View International Tours</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     STUDENT SUCCESS STORIES
+     ============================================================ -->
+<section class="section section-alt" id="success-stories" aria-labelledby="stories-heading">
+  <div class="container">
+
+    <div class="text-center reveal">
+      <span class="section-badge">💬 Student Stories</span>
+      <h2 class="section-title" id="stories-heading">
+        Real Experiences from <span class="text-gradient">Real Students</span>
+      </h2>
+      <p class="section-subtitle">
+        Hear from students and teachers who've experienced the magic of learning beyond classroom walls.
+      </p>
+    </div>
+
+    <div class="grid-3">
+
+      <div class="success-card reveal delay-1">
+        <div class="success-card-top">
+          <div class="success-avatar" aria-hidden="true">👩‍🎓</div>
+          <div class="success-info">
+            <div class="success-name">Priya Sharma</div>
+            <div class="success-school">Delhi Public School, Grade 11</div>
+            <div class="success-stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <p class="success-text">"The European tour completely changed my perspective on history and culture. Visiting the Louvre and standing in front of real paintings I'd only seen in textbooks was surreal. Best experience of my school life!"</p>
+        <span class="success-destination">📍 European Education Tour</span>
+      </div>
+
+      <div class="success-card reveal delay-2">
+        <div class="success-card-top">
+          <div class="success-avatar" aria-hidden="true">👨‍🏫</div>
+          <div class="success-info">
+            <div class="success-name">Mr. Rajesh Kumar</div>
+            <div class="success-school">St. Xavier's School – Science Teacher</div>
+            <div class="success-stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <p class="success-text">"As a teacher accompanying 40 students, I was worried about logistics. Educational Tour handled everything flawlessly – transport, stays, guides. The science museums visit in Singapore was exceptional. Will definitely book again!"</p>
+        <span class="success-destination">📍 Singapore Science Tour</span>
+      </div>
+
+      <div class="success-card reveal delay-3">
+        <div class="success-card-top">
+          <div class="success-avatar" aria-hidden="true">👨‍🎓</div>
+          <div class="success-info">
+            <div class="success-name">Arjun Mehta</div>
+            <div class="success-school">IIT Bombay – Engineering Student</div>
+            <div class="success-stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+          </div>
+        </div>
+        <p class="success-text">"The industrial visit to Pune's automotive plants gave me real-world insight that no classroom could provide. The expert sessions with engineers were incredibly valuable for my career. Highly recommend!"</p>
+        <span class="success-destination">📍 Industrial Visit Package</span>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-8">
+      <a href="testimonials.html" class="btn btn-outline-dark">Read All Reviews →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PARTNER SCHOOLS (Infinite Scroll)
+     ============================================================ -->
+<section class="section" aria-label="Partner schools and colleges">
+  <div class="container">
+
+    <div class="text-center reveal" style="margin-bottom: var(--space-10);">
+      <span class="section-badge">🤝 Our Partners</span>
+      <h2 class="section-title">
+        Trusted by <span class="text-gradient">500+ Schools & Colleges</span>
+      </h2>
+    </div>
+
+    <div class="partners-wrapper">
+      <div class="partners-track" aria-label="Partner institution logos">
+        <!-- First set -->
+        <div class="partner-logo">🏫 Delhi Public School</div>
+        <div class="partner-logo">🎓 St. Xavier's College</div>
+        <div class="partner-logo">🏛️ Kendriya Vidyalaya</div>
+        <div class="partner-logo">📚 Ryan International</div>
+        <div class="partner-logo">🏫 Army Public School</div>
+        <div class="partner-logo">🎓 Amity University</div>
+        <div class="partner-logo">🏛️ Hindu College</div>
+        <div class="partner-logo">📚 Springdales School</div>
+        <div class="partner-logo">🏫 Loreto Convent</div>
+        <div class="partner-logo">🎓 Modern School</div>
+        <!-- Duplicate for seamless loop -->
+        <div class="partner-logo">🏫 Delhi Public School</div>
+        <div class="partner-logo">🎓 St. Xavier's College</div>
+        <div class="partner-logo">🏛️ Kendriya Vidyalaya</div>
+        <div class="partner-logo">📚 Ryan International</div>
+        <div class="partner-logo">🏫 Army Public School</div>
+        <div class="partner-logo">🎓 Amity University</div>
+        <div class="partner-logo">🏛️ Hindu College</div>
+        <div class="partner-logo">📚 Springdales School</div>
+        <div class="partner-logo">🏫 Loreto Convent</div>
+        <div class="partner-logo">🎓 Modern School</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS SLIDER
+     ============================================================ -->
+<section class="section section-alt" id="testimonials" aria-labelledby="testimonials-heading">
+  <div class="container">
+
+    <div class="text-center reveal">
+      <span class="section-badge">⭐ Testimonials</span>
+      <h2 class="section-title" id="testimonials-heading">
+        What Our <span class="text-gradient">Happy Clients Say</span>
+      </h2>
+    </div>
+
+    <div class="testimonials-slider" aria-roledescription="carousel">
+      <div class="testimonials-track">
+
+        <div class="testimonial-card" role="group" aria-label="Testimonial 1 of 4">
+          <div class="testimonial-inner">
+            <div class="testimonial-quote" aria-hidden="true">"</div>
+            <p class="testimonial-text">
+              "Educational Tour organized an absolutely flawless 10-day European tour for our batch of 120 students. The planning was meticulous, safety measures were top-notch, and the educational value was immense. Our students came back with wider perspectives and deeper knowledge. We've already booked our next tour with them!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar-placeholder" aria-hidden="true">👩‍💼</div>
+              <div class="author-info">
+                <div class="author-name">Dr. Sunita Patel</div>
+                <div class="author-role">Principal, Bal Bharati Public School, New Delhi</div>
+              </div>
+              <div class="testimonial-stars" aria-label="5 stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" role="group" aria-label="Testimonial 2 of 4">
+          <div class="testimonial-inner">
+            <div class="testimonial-quote" aria-hidden="true">"</div>
+            <p class="testimonial-text">
+              "As a parent, I was initially nervous about sending my 14-year-old on the Himalayan Adventure tour. But the Educational Tour team was incredibly professional and kept us updated throughout. My son returned transformed – more confident, responsible, and with a genuine love for nature and science. Highly recommend!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar-placeholder" aria-hidden="true">👨‍👧</div>
+              <div class="author-info">
+                <div class="author-name">Mr. Vikram Singh</div>
+                <div class="author-role">Parent, New Delhi</div>
+              </div>
+              <div class="testimonial-stars" aria-label="5 stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" role="group" aria-label="Testimonial 3 of 4">
+          <div class="testimonial-inner">
+            <div class="testimonial-quote" aria-hidden="true">"</div>
+            <p class="testimonial-text">
+              "We organized an industrial visit for 200 engineering students through Educational Tour. The level of coordination was outstanding. Industry experts, factory tours, campus visits – everything was seamlessly executed. The students gained practical insights that will shape their careers. Worth every rupee!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar-placeholder" aria-hidden="true">👨‍🏫</div>
+              <div class="author-info">
+                <div class="author-name">Prof. Anil Sharma</div>
+                <div class="author-role">Department Head, VIT University, Vellore</div>
+              </div>
+              <div class="testimonial-stars" aria-label="5 stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" role="group" aria-label="Testimonial 4 of 4">
+          <div class="testimonial-inner">
+            <div class="testimonial-quote" aria-hidden="true">"</div>
+            <p class="testimonial-text">
+              "The Rajasthan Heritage Tour was magical! Our students learned more about Mughal architecture and Rajput history in 5 days than they would in months of classroom study. The local guides were knowledgeable, the hotels were excellent, and the entire experience was superbly managed. Educational Tour is our go-to partner now."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar-placeholder" aria-hidden="true">👩‍🏫</div>
+              <div class="author-info">
+                <div class="author-name">Ms. Kavita Menon</div>
+                <div class="author-role">History Teacher, Kendriya Vidyalaya, Bangalore</div>
+              </div>
+              <div class="testimonial-stars" aria-label="5 stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-btn prev" aria-label="Previous testimonial">←</button>
+      <div class="slider-dots">
+        <button class="slider-dot active" aria-label="Testimonial 1"></button>
+        <button class="slider-dot" aria-label="Testimonial 2"></button>
+        <button class="slider-dot" aria-label="Testimonial 3"></button>
+        <button class="slider-dot" aria-label="Testimonial 4"></button>
+      </div>
+      <button class="slider-btn next" aria-label="Next testimonial">→</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     NEWSLETTER
+     ============================================================ -->
+<section class="newsletter-section" aria-label="Newsletter subscription">
+  <div class="container">
+    <div class="newsletter-content reveal">
+      <span class="section-badge" style="background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.3); color:white;">📧 Stay Updated</span>
+      <h2 style="margin-top: var(--space-4);">Get Exclusive Tour Deals &amp; Updates</h2>
+      <p>Subscribe to our newsletter and be the first to know about new destinations, special offers, and educational travel tips.</p>
+      <form class="newsletter-form" id="newsletter-form" aria-label="Newsletter subscription form">
+        <input
+          type="email"
+          class="newsletter-input"
+          placeholder="Enter your email address"
+          required
+          aria-label="Your email address"
+          id="newsletter-email"
+        />
+        <button type="submit" class="newsletter-btn">Subscribe →</button>
+      </form>
+      <p style="font-size: 0.8rem; margin-top: 12px; color: rgba(255,255,255,0.6);">✅ No spam, unsubscribe anytime. We respect your privacy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div>
+        <div class="footer-logo">
+          <div class="footer-logo-icon" aria-hidden="true">🎓</div>
+          <span class="footer-logo-title">Educational Tour</span>
+        </div>
+        <p class="footer-desc">
+          India's premier educational travel company, crafting transformative journeys for students since 2010. We believe every destination is a classroom.
+        </p>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="#" class="social-btn" aria-label="Facebook">📘</a>
+          <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+          <a href="#" class="social-btn" aria-label="Twitter/X">🐦</a>
+          <a href="#" class="social-btn" aria-label="YouTube">▶️</a>
+          <a href="#" class="social-btn" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">→ Home</a></li>
+          <li><a href="about.html" class="footer-link">→ About Us</a></li>
+          <li><a href="educational-destinations.html" class="footer-link">→ Destinations</a></li>
+          <li><a href="gallery.html" class="footer-link">→ Gallery</a></li>
+          <li><a href="testimonials.html" class="footer-link">→ Testimonials</a></li>
+          <li><a href="faqs.html" class="footer-link">→ FAQs</a></li>
+          <li><a href="contact.html" class="footer-link">→ Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Tour Categories -->
+      <div>
+        <h3 class="footer-heading">Tour Categories</h3>
+        <ul class="footer-links">
+          <li><a href="domestic-tours.html" class="footer-link">→ Domestic Tours</a></li>
+          <li><a href="international-tours.html" class="footer-link">→ International Tours</a></li>
+          <li><a href="school-college-packages.html" class="footer-link">→ School Packages</a></li>
+          <li><a href="school-college-packages.html" class="footer-link">→ College Packages</a></li>
+          <li><a href="school-college-packages.html" class="footer-link">→ Industrial Visits</a></li>
+          <li><a href="international-tours.html" class="footer-link">→ Europe Tours</a></li>
+          <li><a href="international-tours.html" class="footer-link">→ Asia Tours</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="footer-heading">Contact Info</h3>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true">📍</span>
+            <span>123, Travel Hub, Connaught Place,<br>New Delhi – 110001, India</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true">📞</span>
+            <span>+91 98765 43210<br>+91 11-2345 6789</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true">📧</span>
+            <span>info@educationaltour.com<br>tours@educationaltour.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true">🕐</span>
+            <span>Mon–Sat: 9:00 AM – 7:00 PM<br>Sunday: 10:00 AM – 5:00 PM</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p class="footer-copyright">
+        © 2026 Educational Tour. All rights reserved. | Made with ❤️ for curious minds.
+      </p>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <a href="#" class="footer-bottom-link">Terms of Service</a>
+        <a href="#" class="footer-bottom-link">Cancellation Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ============================================================
+     FLOATING BUTTONS
+     ============================================================ -->
+<a
+  href="https://wa.me/919876543210?text=Hello! I'm interested in your educational tour packages."
+  class="whatsapp-btn"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat on WhatsApp"
+>💬</a>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+<!-- Lightbox (shared) -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+  <button class="lightbox-close" aria-label="Close lightbox">✕</button>
+  <button class="lightbox-nav lightbox-prev" aria-label="Previous image">←</button>
+  <img class="lightbox-img" src="" alt="Gallery image" />
+  <button class="lightbox-nav lightbox-next" aria-label="Next image">→</button>
+</div>
+
+<!-- JS -->
+<script src="js/main.js"></script>
+</body>
+</html>
